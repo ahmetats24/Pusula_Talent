@@ -1,0 +1,15 @@
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\bin\Debug\net9.0\LongestVowelSubsequenceAsJson.exe
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\bin\Debug\net9.0\LongestVowelSubsequenceAsJson.deps.json
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\bin\Debug\net9.0\LongestVowelSubsequenceAsJson.runtimeconfig.json
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\bin\Debug\net9.0\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\bin\Debug\net9.0\LongestVowelSubsequenceAsJson.pdb
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.AssemblyInfoInputs.cache
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.AssemblyInfo.cs
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.csproj.CoreCompileInputs.cache
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.sourcelink.json
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\refint\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.pdb
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\LongestVowelSubsequenceAsJson.genruntimeconfig.cache
+C:\Users\Ahmet\LongestVowelSubsequenceAsJson\obj\Debug\net9.0\ref\LongestVowelSubsequenceAsJson.dll

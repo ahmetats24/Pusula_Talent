@@ -1,0 +1,15 @@
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\bin\Debug\net9.0\MaxIncreasingSubarrayApp.exe
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\bin\Debug\net9.0\MaxIncreasingSubarrayApp.deps.json
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\bin\Debug\net9.0\MaxIncreasingSubarrayApp.runtimeconfig.json
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\bin\Debug\net9.0\MaxIncreasingSubarrayApp.dll
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\bin\Debug\net9.0\MaxIncreasingSubarrayApp.pdb
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.AssemblyInfoInputs.cache
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.AssemblyInfo.cs
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.csproj.CoreCompileInputs.cache
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.sourcelink.json
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.dll
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\refint\MaxIncreasingSubarrayApp.dll
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.pdb
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\MaxIncreasingSubarrayApp.genruntimeconfig.cache
+C:\Users\Ahmet\MaxIncreasingSubarrayApp\obj\Debug\net9.0\ref\MaxIncreasingSubarrayApp.dll
